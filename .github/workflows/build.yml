@@ -41,6 +41,11 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: ChipKarta
-      - run: gh release create "$GITHUB_REF_NAME" ChipKarta.zip --repo "$GITHUB_REPOSITORY" --generate-notes
+      - run: zip -qr screenshots.zip snapshots
+      # Versions 0.x are published as pre-releases.
+      - run: |
+          [[ "$GITHUB_REF_NAME" == v0.* ]] && FLAGS=(--prerelease) || FLAGS=()
+          gh release create "$GITHUB_REF_NAME" ChipKarta.zip screenshots.zip \
+            --repo "$GITHUB_REPOSITORY" --generate-notes "${FLAGS[@]}"
         env:
           GH_TOKEN: ${{ github.token }}
