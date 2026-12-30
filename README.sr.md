@@ -11,7 +11,7 @@ Program za macOS koji čita srpske dozvole boravka i lične karte. Prikazuje pod
 - Ne traži PIN, ništa ne upisuje na karticu i ne povezuje se na internet
 
 > [!NOTE]
-> Ovo je rana verzija, za sada isprobana samo sa simuliranom karticom. Javite kako radi sa vašom, ali **ne prilažite odštampane obrasce, fotografije ni podatke sa kartice**.
+> Ovo je rana verzija, za sada isprobana sa jednom pravom dozvolom boravka. Lične karte za strance i državljane nisu isprobane. Javite kako radi sa vašom, ali **ne prilažite odštampane obrasce, fotografije ni podatke sa kartice**.
 
 ## Instalacija
 
