@@ -10,6 +10,13 @@ A native macOS reader for Serbian residence permits and ID cards. It shows the d
 - Interface in English, Serbian (Latin and Cyrillic) and Russian
 - Needs no PIN, never writes to the card and makes no network connections
 
+<p>
+  <img src="docs/data-en.png" alt="App window with card data" width="54%" valign="top">
+  <img src="docs/form.png" alt="Printed form" width="42%" valign="top">
+</p>
+
+<sub>Sample data, not a real person.</sub>
+
 > [!NOTE]
 > This is an early version, tested so far with one real residence permit. Foreigner and citizen ID cards are untested. Please report how it works with yours, but **do not attach printouts, photos or card data to issues**.
 
